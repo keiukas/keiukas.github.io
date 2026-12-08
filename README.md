@@ -1,6 +1,3 @@
----
-layout: default
----
 <div class="hero">
   <div class="identity">
     <img class="portrait" src="images/headshot.png" alt="Portrait of Gangjun Lee">
