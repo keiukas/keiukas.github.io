@@ -1,63 +1,75 @@
-<img src="images/headshot.png" alt text ="heashot" width = 200>
+---
+layout: default
+---
+<div class="hero">
+  <div class="identity">
+    <img class="portrait" src="images/headshot.png" alt="Portrait of Gangjun Lee">
+    <div class="name">Gangjun Lee</div>
+    <div class="kicker">UW Tacoma · CS</div>
+  </div>
+  <div>
+    <div class="kicker">Welcome to my portfolio</div>
+    <h1>Building software.<br>Learning through curiosity.</h1>
+    <p>Computer Science student interested in software engineering, secure software development, and building practical applications.</p>
+    <a class="btn" href="#projects">Explore projects ↓</a>
+    <a class="btn secondary" href="images/Resume.pdf">View résumé ↗</a>
+  </div>
+</div>
 
- &ensp;&ensp;&ensp; **[Email](gangjun210@gmail.com)**
- **[GitHub](https://github.com/keiukas)**
- **[LinkedIn](https://www.linkedin.com/in/gangjun-lee/)**
+## About Me
 
-## **Hello!**
+I'm a Computer Science student at the University of Washington Tacoma, pursuing a minor in Economics. Growing up in a family of software developers, I became fascinated by how computers and the internet connect people and bring ideas to life.
 
-**Computer Science Student** | **Aspiring Software Engineer** | **Interested in Secure Software Development**
+Today, I'm developing my skills in object-oriented programming, software design, and web development. I'm particularly interested in building reliable, secure applications that solve practical problems. I also look forward to opportunities to strengthen my communication and leadership skills.
 
-Welcome to my portfolio! my name is Gangjun Lee, I'm a Computer Science student at the University of Washington Tacoma with an interest in software engineering and building practical applications.
+## Projects
 
-I'm currently developing my programming skills through coursework, personal projects, and independent learning.
+A growing collection of programming projects that reflect my development as a software engineer.
 
-## 👨‍💻 About Me
+<div class="project" markdown="1">
+<div class="kicker">Academic project · In development</div>
 
-I'm currently pursuing a computer science degree with a minor in economics at University of Washington, Tacoma. I grew up in a family of software developers, so naturally I 
-was surrounded by computers. The internet fascinated in how it was able to connect people from around the world and host peoples thoughts and ideas.  It launched my interest in 
-computers applications and eventually led me to pursue a computer science degree. As I continue to progress through my program, I'm excited to learn about ways I can create software
-that excited me when I was younger. However, I'm also excited to tackle projects and take professional opportunities that can develop and strengthen my leadership and communication skills.
+### Java Drawing Application
 
-## 🚀 Projects
+A graphical programming project exploring shape creation, user interaction, and customizable drawing settings.
 
-This section is a work in progress...
+<div class="tags"><span>Java</span><span>Swing</span><span>Event handling</span><span>OOP</span></div>
 
+**Technical focus:** Coordinating application state with user interface events and separating responsibilities across classes.
 
-| Category | Technologies |
-|---|---|
-| Programming Languages | Java |
-| Currently Learning | JavaScript, HTML, CSS |
-| Development Tools | Git, GitHub, VS Code |
-| Core Concepts | Object-Oriented Programming, Data Structures, Algorithms, File I/O |
-| Areas of Interest | Software Engineering, Secure Software Development |
+<!-- Add an actual project screenshot here when available:
+![Drawing application screenshot](images/projects/drawing-app.png)
+Add a repository link only if the course permits sharing the code.
+-->
+</div>
 
-### Relevant Coursework
-- Programming Fundamentals (TCSS 141, 142, 143) 
-- Programming practicum 
-- Discrete Structures
+## Skills
 
-## 💼 Experience
+| Category | Skills |
+| --- | --- |
+| Programming | Java, object-oriented programming, data structures, algorithms, file I/O |
+| Development tools | Git, GitHub, Visual Studio Code |
+| Currently learning | HTML, CSS, JavaScript, secure software development |
+| Soft skills | Communication, teamwork, adaptability, reliability, problem-solving |
 
-*Currently seeking opportunities to gain practical software development experience.*
+## Education
 
-### Busser
+### University of Washington Tacoma
 
-**Organization:** Sumo Sushi
+Computer Science · Minor in Economics
 
-**Duration:** 6/25/2024 - 7/25/2025
+## Résumé
 
-**Responsibilities and Accomplishments:**
-- Greeted, sat, and cleaned after customers. Efficiently communicated to staff and customers under a fast pace environment to ensure business and customer satisfaction.
-- The ability to work and communicate to different parties under high stress situations had to be developed to work efficiently. 
-- Worked consistently and reliably to be offered a promotion and several raises. 
+Learn more about my education, experience, and technical background.
 
-*This section will be updated as I gain additional professional experience.*
+[View my résumé](images/Resume.pdf)
 
-## 📄 Resume
+## Contact
 
-Interested in learning more about my education, experience, and technical skills?
+I'm interested in internship opportunities, technical projects, and professional connections.
 
-**[View My Resume](images/Resume.pdf)**
+[Email](mailto:gangjun210@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gangjun-lee/)
 
 ---
+
+<small>© Gangjun Lee · Made with curiosity.</small>
