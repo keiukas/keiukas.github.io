@@ -21,23 +21,21 @@ Today, I'm developing my skills in object-oriented programming, software design,
 
 ## Projects
 
-A growing collection of programming projects that reflect my development as a software engineer.
-
 <div class="project" markdown="1">
-<div class="kicker">Academic project · In development</div>
+<div class="kicker">Group project · In development</div>
 
-### Java Drawing Application
+### Breakout Clone
 
-A graphical programming project exploring shape creation, user interaction, and customizable drawing settings.
+A collaborative recreation of the classic arcade game Breakout. Players control a paddle to bounce a ball toward rows of colorful bricks, earning points as bricks are cleared while trying to preserve their remaining lives.
 
-<div class="tags"><span>Java</span><span>Swing</span><span>Event handling</span><span>OOP</span></div>
+<div class="tags"><span>Game development</span><span>Team collaboration</span><span>Problem-solving</span></div>
 
-**Technical focus:** Coordinating application state with user interface events and separating responsibilities across classes.
+**Project focus:** Paddle and ball interaction, brick collision behavior, scoring, and tracking player lives.
 
-<!-- Add an actual project screenshot here when available:
-![Drawing application screenshot](images/projects/drawing-app.png)
-Add a repository link only if the course permits sharing the code.
--->
+<figure style="margin: 18px 0 0;">
+  <img src="images/breakout-gameplay.webp" alt="Breakout gameplay showing colorful bricks, a paddle, ball, score, and remaining lives" style="display:block;width:100%;max-width:480px;height:auto;margin:auto;border:1px solid #aeb7ae;">
+  <figcaption style="font-size:13px;text-align:center;margin-top:8px;">Gameplay screenshot from our current group project.</figcaption>
+</figure>
 </div>
 
 ## Skills
