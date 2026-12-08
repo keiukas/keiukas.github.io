@@ -1,0 +1,6 @@
+---
+layout: default
+permalink: /
+---
+{% capture portfolio_content %}{% include_relative README.md %}{% endcapture %}
+{{ portfolio_content | markdownify }}
