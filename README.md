@@ -33,7 +33,7 @@ A collaborative recreation of the classic arcade game Breakout. Players control 
 **Project focus:** Paddle and ball interaction, brick collision behavior, scoring, and tracking player lives.
 
 <figure style="margin: 18px 0 0;">
-  <img src="images/breakout-gameplay.webp" alt="Breakout gameplay showing colorful bricks, a paddle, ball, score, and remaining lives" style="display:block;width:100%;max-width:480px;height:auto;margin:auto;border:1px solid #aeb7ae;">
+  <img src="images/breakout-game.jpg" alt="Breakout gameplay showing colorful bricks, a paddle, ball, score, and remaining lives" style="display:block;width:100%;max-width:480px;height:auto;margin:auto;border:1px solid #aeb7ae;">
   <figcaption style="font-size:13px;text-align:center;margin-top:8px;">Gameplay screenshot from our current group project.</figcaption>
 </figure>
 </div>
