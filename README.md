@@ -9,7 +9,7 @@
     <h1>Building software.<br>Learning through curiosity.</h1>
     <p>Computer Science student interested in software engineering, secure software development, and building practical applications.</p>
     <a class="btn" href="#projects">Explore projects ↓</a>
-    <a class="btn secondary" href="images/Resume.pdf">View résumé ↗</a>
+    <a class="btn secondary" href="#résumé">View résumé ↓</a>
   </div>
 </div>
 
@@ -59,7 +59,14 @@ Computer Science · Minor in Economics
 
 Learn more about my education, experience, and technical background.
 
-[View my résumé](images/Resume.pdf)
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 18px;">
+  <a class="btn" href="images/Resume.pdf" download="Gangjun-Lee-Resume.pdf">Download résumé ↓</a>
+  <a class="btn secondary" href="images/Resume.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
+</div>
+
+<object data="images/Resume.pdf" type="application/pdf" aria-label="Gangjun Lee's résumé" style="display:block;width:100%;height:clamp(420px,100vw,820px);border:1px solid #aeb7ae;background:#fff;">
+  <p>Your browser does not support embedded PDFs. <a href="images/Resume.pdf">Open the résumé</a> or use the download button above.</p>
+</object>
 
 ## Contact
 
