@@ -26,11 +26,12 @@ Today, I'm developing my skills in object-oriented programming, software design,
 
 ### Breakout Clone
 
-A collaborative recreation of the classic arcade game Breakout. Players control a paddle to bounce a ball toward rows of colorful bricks, earning points as bricks are cleared while trying to preserve their remaining lives.
+A collaborative recreation of the game Breakout. Players control a paddle to bounce a ball toward rows of colorful bricks, earning points as bricks are cleared while trying to preserve their remaining lives.
 
 <div class="tags"><span>Game development</span><span>Team collaboration</span><span>Problem-solving</span></div>
 
 **Project focus:** Paddle and ball interaction, brick collision behavior, scoring, and tracking player lives.
+**My Contribution:** I was responsible for creating the screens for the different phases of the game. 
 
 <figure style="margin: 18px 0 0;">
   <img src="images/breakout-game.jpg" alt="Breakout gameplay showing colorful bricks, a paddle, ball, score, and remaining lives" style="display:block;width:100%;max-width:480px;height:auto;margin:auto;border:1px solid #aeb7ae;">
@@ -45,7 +46,7 @@ A collaborative recreation of the classic arcade game Breakout. Players control 
 | Programming | Java, object-oriented programming, data structures, algorithms, file I/O |
 | Development tools | Git, GitHub, Visual Studio Code |
 | Currently learning | HTML, CSS, JavaScript, secure software development |
-| Soft skills | Communication, teamwork, adaptability, reliability, problem-solving |
+| Relevant skills | Communication, teamwork, adaptability, reliability, problem-solving |
 
 ## Education
 
@@ -63,8 +64,8 @@ Learn more about my education, experience, and technical background.
 
 I'm interested in internship opportunities, technical projects, and professional connections.
 
-[Email](mailto:gangjun210@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gangjun-lee/)
+[Email](mailto:gangjun210@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gangjun-lee/) · [Github](https://github.com/keiukas) 
 
 ---
 
-<small>© Gangjun Lee · Made with curiosity.</small>
+<small>© Gangjun Lee.</small>
