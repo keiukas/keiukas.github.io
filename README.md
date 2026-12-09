@@ -31,6 +31,7 @@ A collaborative recreation of the game Breakout. Players control a paddle to bou
 <div class="tags"><span>Game development</span><span>Team collaboration</span><span>Problem-solving</span></div>
 
 **Project focus:** Paddle and ball interaction, brick collision behavior, scoring, and tracking player lives.
+
 **My Contribution:** I was responsible for creating the screens for the different phases of the game. 
 
 <figure style="margin: 18px 0 0;">
